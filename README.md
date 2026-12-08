@@ -25,5 +25,13 @@ Always check code of the lua plugins before using them!
 ### EQ Presets
 None lol
 
+### Custom sources
+- Radio (1300+ stations, 10 countries, offline M3U)
+- Podcasts (any RSS feed)
+- Audius search
+- Internet Archive audio search
+
+See [sources/](sources/) for scripts and setup.
+
 ## Contributing
 Feel free to pr plugins!

@@ -1,3 +1,7 @@
+-- author: coldbrxthe
+-- version: 1.0.0
+-- name: hq
+-- requires: none
 return {
     on_search_query = function(query)
     if not query:lower():match("high quality") and not query:lower():match("audio") then

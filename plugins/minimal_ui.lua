@@ -1,3 +1,7 @@
+-- author: coldbrxthe
+-- version: 1.0.0
+-- name: minimal-ui
+-- requires: none
 plugin = {}
 
 local CFG = {

@@ -1,3 +1,7 @@
+-- author: coldbrxthe
+-- version: 1.0.0
+-- name: lastfm
+-- requires: none
 local LOVE_KEY = "char:l"
 local TAB_ID = "lastfm"
 local HELPER_CHECK_SECS = 15
@@ -1240,6 +1244,8 @@ local function read_status()
   return status_cache
 end
 
+local pending_config_flash = nil
+
 local plugin = {}
 
 function plugin.on_song_start(song)
@@ -1257,16 +1263,18 @@ function plugin.on_song_start(song)
     config_notice_shown = true
     local cfg = read_file(config_file) or ""
     if not cfg:match('api_key%s*=%s*"[^"]%S') then
-      return {
-        flash = "Last.fm: set api_key in lastfm.toml, then run the helper with --auth",
-        flash_seconds = 6,
-      }
+      pending_config_flash = "Last.fm: set api_key in lastfm.toml, then run the helper with --auth"
     end
   end
   return nil
 end
 
 function plugin.on_event(event, state)
+  if pending_config_flash then
+    local msg = pending_config_flash
+    pending_config_flash = nil
+    return { flash = msg, flash_seconds = 6 }
+  end
   if type(event) ~= "table" then
     return nil
   end

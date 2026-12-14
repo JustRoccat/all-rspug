@@ -1,3 +1,7 @@
+-- author: coldbrxthe
+-- version: 1.0.0
+-- name: manager
+-- requires: none
 local plugin = {}
 
 local API_BASE = "https://api.github.com/repos/JustRoccat/all-rspug/contents/"
@@ -6,7 +10,7 @@ local RAW_BASE = "https://raw.githubusercontent.com/JustRoccat/all-rspug/main/"
 local categories = {
   { id = "plugins", name = "Plugins", path = "/.config/rs-pug/plugins/", repo_dir = "plugins", ext = ".lua" },
   { id = "themes", name = "Themes", path = "/.config/rs-pug/themes/", repo_dir = "themes", ext = ".json" },
-  { id = "eq", name = "Equalizers", path = "/.config/rs-pug/eqpresets/", repo_dir = "eq", ext = ".json" }
+  { id = "eq", name = "Equalizers", path = "/.config/rs-pug/eqpresets/", repo_dir = "eqpresets", ext = ".json" }
 }
 
 local active_cat_idx = 1
@@ -111,7 +115,7 @@ function plugin.on_ui_config(state)
     layout = {
       queue_width_percent = 35,
       custom_sections = {
-        { id = "dynamic_store_status", position = "below_player", height = 3, content = "lua" }
+        { id = "dynamic_store_status", position = "below_player", height = 3 }
       }
     }
   }

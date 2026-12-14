@@ -11,7 +11,7 @@ Drop-in `command` sources for `~/.config/rs-pug/config.toml`. Each script takes
 | `podcast-search.py` | Any RSS feed: query is a feed URL or a nickname from `FEEDS` in the script. |
 | `audius-search.py` | Audius track search via public API. |
 | `archive-search.py` | Internet Archive audio search. |
-| `soulseek-search.py` | Soulseek search via local daemon (needs `aioslsk`, see Setup below). |
+| `soulseek-search.py` | Soulseek search via local daemon (needs `aioslsk`, see Setup below) (no comments because i feel like an asshole and i want it harder to read, love you too guys) |
 
 ## Setup
 

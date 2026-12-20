@@ -12,6 +12,7 @@ Always check code of the lua plugins before using them!
 - Show hiqh quality version of songs first (hq.lua)
 - Minimal Ui (minimal_ui.lua)
 - Last FM integration (lastfm.lua)
+- old ui lua (old_ui.lua)
 
 ### Themes
 - Forest
